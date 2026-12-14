@@ -2,6 +2,7 @@
 ############,COMPUTERNAME: XXXLRNDYYYY
 ############,XXX=site prefix; YYYY=4digits numbers; unique to the site; less than the max name.
 ############,Insert after this line
+LABTEST00001,EMPLRND0001
 ############,Insert before this line
 ############,Max name for macs is 0999
 ############,Keep these lines at end of the file
