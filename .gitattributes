@@ -1,0 +1,3 @@
+# Make sure .csv are normalized with native line endings on checkout
+*.csv text
+*.CSV text

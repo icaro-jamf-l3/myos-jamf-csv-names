@@ -1,0 +1,15 @@
+############,Format: SERIALNUMBER[comma]COMPUTERNAME
+############,COMPUTERNAME: XXXLRNDYYYY
+############,XXX=site prefix; YYYY=4digits numbers; unique to the site; less than the max name.
+############,Insert after this line
+LABJNE00V8,BLRLRND4016
+LAB30DN0YB,BLRLRND4021
+LABY4AWTY0,BLRLRND4022
+LAB88O5OR1,BLRLRND4045
+LAB5BYVZK3,BLRDRND1563
+LABI8BZBF1,BLRLRND1566
+LABI3LDQYU,BLRLRND1567
+LABN3UVYR0,BLRLRND1568
+LABQF4B8DW,BLRLRND1570
+############,Mac names ranges 0-2999 + 4000-5000
+############,Keep this at end of the file
